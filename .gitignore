@@ -1,0 +1,8 @@
+.upstream/
+**/.upstream/
+__pycache__/
+*.pyc
+.DS_Store
+.local/
+*.blend
+*.blend1

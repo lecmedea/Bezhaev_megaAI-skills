@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cth9191",
+    "repository": "https://github.com/cth9191/blender-to-web",
+    "commit": "b591a0ab512c37c05ba9b8ea2168b66104bc9115",
+    "branch": "codex/blender-to-web-workflow",
+    "license": "reference-only",
+    "scope": null,
+    "delivery": "upstream-reference"
+  },
+  {
+    "id": "czlonkowski",
+    "repository": "https://github.com/czlonkowski/blender-web-3d-skill",
+    "commit": "858762f1add7f1d9f5dcb1fb1d0b55f71906bf0d",
+    "branch": "main",
+    "license": "MIT",
+    "scope": "plugins/blender-web-3d/skills/blender-web-3d",
+    "delivery": "bundled"
+  },
+  {
+    "id": "freshtechbro",
+    "repository": "https://github.com/freshtechbro/claudedesignskills",
+    "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+    "branch": "main",
+    "license": "MIT",
+    "scope": ".claude/skills/blender-web-pipeline",
+    "delivery": "bundled"
+  },
+  {
+    "id": "grapeot",
+    "repository": "https://github.com/grapeot/gpt_3d_skill",
+    "commit": "d35e84ab193258e802c690c42dc39d90324a1e52",
+    "branch": "master",
+    "license": "reference-only",
+    "scope": null,
+    "delivery": "upstream-reference"
+  },
+  {
+    "id": "el4cteo",
+    "repository": "https://github.com/el4cteo/blender-skills",
+    "commit": "ab601e27a247c18773924188eb580f81c561b249",
+    "branch": "main",
+    "license": "MIT",
+    "scope": "skills",
+    "delivery": "bundled"
+  },
+  {
+    "id": "arjun988",
+    "repository": "https://github.com/arjun988/blender-skills",
+    "commit": "904f095d8f36a6e72adaebb08d07f884a074743d",
+    "branch": "main",
+    "license": "MIT",
+    "scope": ".claude/skills",
+    "delivery": "bundled"
+  }
+]
